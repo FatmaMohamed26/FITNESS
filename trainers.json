@@ -1,0 +1,5 @@
+{"_id":{"$oid":"68d85d0743f329cb7507832f"},"name":"yasmin karem","email":"yasmin@example.com","password":"654321","sports":[],"sessions":[],"__v":0}
+{"_id":{"$oid":"68d86003d1f4351c06db1b50"},"name":"hams mohamed","email":"hams@example.com","password":"9876","sports":[],"sessions":[],"__v":0}
+{"_id":{"$oid":"68d86294276bb31aba40cbee"},"name":"hamza mamdoh","email":"hamza@example.com","password":"2587","sports":[],"sessions":[],"__v":0}
+{"_id":{"$oid":"68d9121ece55d6ab14257c54"},"name":"hesham ahmed","email":"hesham@example.com","password":"123456","sports":[],"sessions":[],"__v":0}
+{"_id":{"$oid":"68d91258ce55d6ab14257c57"},"name":"walaa mahmoud","email":"walaa@example.com","password":"654123","sports":[],"sessions":[],"__v":0}
